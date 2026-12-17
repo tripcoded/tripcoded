@@ -12,8 +12,7 @@ I am a exclusive member of
                                          
 ```
 
-🌐 **Portfolio:**  
-👉teamparadox.cv(teamparadox.cv)
+🌐 **Portfolio:** [teamparadox.cv](https://teamparadox.cv)
 
 💻 I enjoy working with programming languages like **C, C++, Python, and JavaScript**, and I use tools like **Git & GitHub** to build and share my projects. I constantly challenge myself by learning new frameworks and technologies that help me grow as a developer.
 
